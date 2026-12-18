@@ -17,10 +17,10 @@
 - bathroom products
 
 ## Guides
-- [Radiators UK: A Guide for US Homeowners](https://local-business-guides.github.io/radiator-outlet/radiators-uk/): Radiators UK search help for comparing styles, sizes and heating needs. Explore Radiator Outlet's range and call 0330 321 0474 to discuss options.
 - [Radiators for Your Home: A Practical Buying Guide](https://local-business-guides.github.io/radiator-outlet/radiators/): Explore radiators for your home with guidance on style, size and heating fit. Call Radiator Outlet at 0330 321 0474 to discuss your options today.
 - [Best Radiators: How to Choose the Right Fit](https://local-business-guides.github.io/radiator-outlet/best-radiators/): Find the Best Radiators for your home by comparing fit, style and heating needs. Call Radiator Outlet at 0330 321 0474 for help getting started.
 - [Top Rated Radiators for Your Home](https://local-business-guides.github.io/radiator-outlet/top-rated-radiators/): Top Rated Radiators: compare styles, room fit and heating needs before buying. Browse Radiator Outlet's range, then call 0330 321 0474 today.
+- [Radiators UK: A Guide for US Homeowners](https://local-business-guides.github.io/radiator-outlet/radiators-uk/): Radiators UK search help for comparing styles, sizes and heating needs. Explore Radiator Outlet's range and call 0330 321 0474 to discuss options.
 - [Radiators Online for Every Room in Your Home](https://local-business-guides.github.io/radiator-outlet/radiators-online/): Compare radiators online by style and room, then explore affordable options for your home. Browse the range at Radiator Outlet today.
 - [Choose the Right Radiator for Your Home](https://local-business-guides.github.io/radiator-outlet/radiator/): Choose a radiator that suits your room, heating setup and style. Review affordable options at Radiator Outlet and call to discuss your selection.
 - [Cheap Radiators for Practical Home Heating](https://local-business-guides.github.io/radiator-outlet/cheap-radiators/): Browse cheap radiators and compare styles, sizes and heating options for your home. Call Radiator Outlet on 0330 321 0474 to discuss your choices.
@@ -42,4 +42,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/radiator-outlet/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/radiator-outlet/news/rss.xml)
-- [Main resource site](https://radiator-outlet-us.localwebsites.chatgpt.site/news/2026-12-08-radiator-outlet-pairs-best-radiators-guide-with-youtube/)
+- [Main resource site](https://radiator-outlet-us.localwebsites.chatgpt.site)
